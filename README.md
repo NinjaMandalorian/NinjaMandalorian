@@ -2,11 +2,11 @@
 
 [![wakatime](https://wakatime.com/badge/user/4a963381-47dd-4e74-9d03-b5dd1f96287a.svg)](https://wakatime.com/@4a963381-47dd-4e74-9d03-b5dd1f96287a)
 <br>
-Currently studying Software Engineering BSc
+**MSCi** in Software Engineering
 <br>
-Working on Java, TS and more.
+Working on Java, TypeScript, Luau and more.
 <br>
-ImplodusNuclei#4996 - Discord for Contact
+Discord - ImplodusNuclei
 <br>
 
 ---
